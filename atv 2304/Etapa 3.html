@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etapa 3</title>
+</head>
+<body>
+    <div class="box1">content-box</div>
+    <div class="box2">border-box</div>
+    <style>
+
+        body {
+            display: flex; 
+            flex-direction: row;
+        }
+
+        .box1 {
+            width: 200px;
+            border: 5px solid rgb(0, 132, 255); 
+            padding: 20px;
+            box-sizing: content-box;
+        }
+
+        .box2 {
+            width: 200px;
+            border: 5px solid rgba(255, 0, 0, 0.479); 
+            padding: 20px;
+            box-sizing: content-box;
+        }
+    </style>
+</body>
+</html>
